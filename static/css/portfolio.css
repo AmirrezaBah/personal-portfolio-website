@@ -1,0 +1,25 @@
+/* Portfolio-specific refinements; original Grayscale theme retained. */
+.masthead {
+  background: linear-gradient(160deg, #253748 0%, #14202c 55%, #000 100%);
+}
+.signup-section {
+  background: linear-gradient(160deg, #1d303d 0%, #0c151d 70%, #000 100%);
+}
+.masthead .portfolio-name {
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #fff;
+}
+.masthead .portfolio-subtitle {
+  font-size: clamp(1.05rem, 2.5vw, 1.5rem);
+  max-width: none;
+}
+.projects-section .card {
+  border-radius: 0.5rem;
+}
+#contact textarea {
+  min-height: 9rem;
+}
