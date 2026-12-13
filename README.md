@@ -67,13 +67,13 @@ If the session key is missing, a random local-development key is generated. Conf
 
 ## Deployment
 
-The original Procfile has been updated to use the application factory:
+The original Procfile and Gunicorn entry point are preserved. The application factory is also available for isolated testing:
 
 ```bash
-gunicorn 'main:create_app()'
+gunicorn main:app
 ```
 
-Gunicorn is installed on non-Windows systems. Existing hosting configurations referencing `main:app` need to be updated. Configure a persistent secret, HTTPS and the appropriate SMTP credentials before enabling the form. Add rate limiting or anti-abuse controls at the hosting layer before exposing a public contact form; CSRF protection alone does not prevent automated spam. Verify that outbound SMTP is allowed by the host.
+Gunicorn is installed on non-Windows systems. Configure a persistent secret, HTTPS and the appropriate SMTP credentials before enabling the form. Add rate limiting or anti-abuse controls at the hosting layer before exposing a public contact form; CSRF protection alone does not prevent automated spam. Verify that outbound SMTP is allowed by the host.
 
 ## Project structure
 
